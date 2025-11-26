@@ -1,0 +1,25 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+#text {
+    width: 100%;
+    padding: 15px;
+    border: 3px solid #000;
+    line-height: 1.6;
+    margin-top: 20px;
+    white-space: pre-wrap;
+}
+
+mark {
+    background: yellow;
+}
+
+#searchBox {
+    padding: 10px;
+    width: 70%;
+    font-size: 16px;
+    border: 3px solid #000;
+  
+}
